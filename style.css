@@ -1,0 +1,179 @@
+body {
+    margin: 0;
+    background: #0d0d0d;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #111;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a, .dropbtn {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.tariff-btn {
+    border: 1px solid white;
+    padding: 5px 15px;
+    border-radius: 8px;
+}
+
+/* DROPDOWN */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: white;
+    color: black;
+    min-width: 180px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+    color: black;
+    text-decoration: none;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 280px;
+    padding: 25px;
+    border-radius: 20px;
+    background: #222;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card button {
+    background: white;
+    color: black;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background: #dcdcdc;
+}
+
+.gold { background: linear-gradient(#5e4e00, #000000); }
+.bronze { background: linear-gradient(#5e2e00, #000000); }
+.green { background: linear-gradient(#004d3d, #000000); position: relative; }
+
+.top-tag {
+    background: #00b894;
+    color: black;
+    padding: 5px 15px;
+    position: absolute;
+    top: -10px;
+    right: 0;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.price {
+    margin-top: 15px;
+}
+
+/* LOGIN FORM */
+.form-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.login-form {
+    background: #1b1b1b;
+    padding: 40px;
+    border-radius: 15px;
+    width: 320px;
+    text-align: center;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary { background: white; }
+.secondary { background: #333; color: white; }
+
+.primary:hover { background: #dcdcdc; }
+.secondary:hover { background: #444; }
+
+/* RESPONSIVE */
+@media (max-width: 800px) {
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
